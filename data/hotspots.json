@@ -1,97 +1,97 @@
 {
-  "updatedAt": "2026-11-29T06:42:30.702Z",
+  "updatedAt": "2026-11-30T07:24:30.406Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
     {
-      "title": "俄罗斯电影艺术交流周在福州启幕 三项合作签约",
-      "summary": "中新社福州11月28日电 (叶秋云)作为2026年海上丝绸之路国际文化旅游节的重要活动，俄罗斯电影艺术交流周28日在福州启幕。启动仪式上，三项中俄电影合作项…",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739292.shtml",
-      "publishedAt": "2026-11-28T09:08:40.000Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
-      "topic": "文化"
-    },
-    {
-      "title": "双奥文化进校园活动走进北京科技大学",
-      "summary": "中新网北京11月28日电 (记者 吕少威 董泽宇)由北京奥运城市发展促进会、北京科技大学联合主办的“双奥文化进校园暨北京科技大学奥运名人堂”主题活动28日在…",
+      "title": "全球逾3000名小勇士齐聚广州“以赛会友”",
+      "summary": "中新网广州11月29日电 (记者 张璐)2026泰兰尼斯-斯巴达勇士儿童赛广州站(简称“赛事”)28日至29日在广州市南沙区举行，吸引美国、英国、加拿大、南…",
       "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739437.shtml",
-      "publishedAt": "2026-11-28T13:27:08.000Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
-      "topic": "科技"
+      "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739650.shtml",
+      "publishedAt": "2026-11-29T10:58:16.000Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
+      "topic": "社会"
     },
     {
-      "title": "“丝路传韵”海丝艺术展在福州闽江之心启幕",
-      "summary": "中新网福州11月28日电 (记者 闫旭)作为2026年海上丝绸之路国际文化旅游节的文化艺术交流活动，“丝路传韵”海丝艺术展于28日在福州闽江之心·青年广场(…",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/11-28/10739426.shtml",
-      "publishedAt": "2026-11-28T13:14:11.000Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
-      "topic": "文化"
+      "title": "不满媒体频繁用AI一词，特朗普计划强制美国证券市场用SI取代",
+      "summary": "此前他把沿用多年的美国“国防部”改回“战争部”，还试图将肯尼迪表演艺术中心更名为“特朗普-肯尼迪中心”，但被联邦法院以“未经国会批准”为由驳回。",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15390465.html",
+      "publishedAt": "2026-11-30T07:10:59.000Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
+      "topic": "社会"
+    },
+    {
+      "title": "新《城市轨道交通运营管理规定》明年3月1日起施行",
+      "summary": "交通运输部今天(30日)上午举行新闻发布会。会上，交通运输部相关负责人介绍，《城市轨道交通运营管理规定》已于近日修订印发，并将从2027年3月1日起施行。",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740068.shtml",
+      "publishedAt": "2026-11-30T06:28:12.000Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
+      "topic": "社会"
+    },
+    {
+      "title": "中国官方将学生人工智能素养纳入教育质量评估体系",
+      "summary": "中新社北京11月30日电 记者11月30日从中国教育部获悉，《中小学生人工智能素养框架(2026年版)》于近日印发，要求各地依据各学段指标要求，系统设计人工…",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740096.shtml",
+      "publishedAt": "2026-11-30T07:19:51.000Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
+      "topic": "社会"
     },
     {
       "title": "“跟着赛事去旅行”：2026黄山马拉松“赛事护照”激活体育文旅消费",
       "summary": "中新网黄山11月29日电(江婉琪)29日，2026黄山马拉松暨首届亚洲大师马拉松赛在安徽省黄山市鸣枪开赛。跑者杜海楼和太太从香港赶来参赛。他说：“很方便，差…",
-      "source": "中新网",
+      "source": "中新网体育",
       "url": "https://www.chinanews.com.cn/ty/2026/11-29/10739582.shtml",
       "publishedAt": "2026-11-29T06:25:11.000Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
       "topic": "文化"
     },
     {
-      "title": "近500名全国骑行爱好者“骑”聚广州增城",
-      "summary": "中新网广州11月28日电 (记者 张璐)“中国体育彩票”2026环粤港澳大湾区城市自行车挑战赛(广州·增城站)(简称“赛事”)28日在广州市增城区白水寨风景…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/11-28/10739388.shtml",
-      "publishedAt": "2026-11-28T12:38:21.000Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
+      "title": "2026电影贺岁档开启 “跟着电影游中国”海外放映启动",
+      "summary": "央视网消息(新闻联播)：2026年电影贺岁档11月27日正式开启。包括动画电影《西游记之真假美猴王》《马兰花开的声音》等超50部中外影片宣布定档，题材涵盖神…",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-30/10740015.shtml",
+      "publishedAt": "2026-11-30T05:42:42.000Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
       "topic": "文化"
     },
     {
-      "title": "歼-35A将首次真机静态展示！释放怎样的信号？",
-      "summary": "一架银灰色歼-35A昨天(28日)平稳降落在珠海金湾机场，它将在第十六届中国国际航空航天博览会(中国航展)上，首次以真机形式亮相1号馆航空工业集团展台中央。",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739552.shtml",
-      "publishedAt": "2026-11-29T05:23:34.000Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
-      "topic": "科技"
-    },
-    {
-      "title": "央企密集释放就业岗位",
+      "title": "老人深陷电诈：我被骗倒霉 不是你们钱",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E5%A4%AE%E4%BC%81%E5%AF%86%E9%9B%86%E9%87%8A%E6%94%BE%E5%B0%B1%E4%B8%9A%E5%B2%97%E4%BD%8D&sa=fyb_news",
-      "publishedAt": "2026-11-29T06:42:30.702Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
+      "url": "https://m.baidu.com/s?word=%E8%80%81%E4%BA%BA%E6%B7%B1%E9%99%B7%E7%94%B5%E8%AF%88%EF%BC%9A%E6%88%91%E8%A2%AB%E9%AA%97%E5%80%92%E9%9C%89+%E4%B8%8D%E6%98%AF%E4%BD%A0%E4%BB%AC%E9%92%B1&sa=fyb_news",
+      "publishedAt": "2026-11-30T07:24:30.406Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
       "topic": "社会"
     },
     {
-      "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
-      "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott …",
-      "source": "Solidot科技",
-      "url": "https://www.solidot.org/story?sid=86019",
-      "publishedAt": "2026-11-28T15:03:53.000Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
-      "topic": "科技"
-    },
-    {
-      "title": "科学家用海鸟监视关闭 AIS 信号的船只",
-      "summary": "并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。一项新研究提出了一种发现未被监测船只的策略：将录音设备绑在海鸟身上。船…",
-      "source": "Solidot科技",
-      "url": "https://www.solidot.org/story?sid=86016",
-      "publishedAt": "2026-11-28T12:14:46.000Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
-      "topic": "科技"
-    },
-    {
-      "title": "运动会100米跨栏以为跨完栏就结束了",
+      "title": "保护好传承好利用好非物质文化遗产",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E8%BF%90%E5%8A%A8%E4%BC%9A100%E7%B1%B3%E8%B7%A8%E6%A0%8F%E4%BB%A5%E4%B8%BA%E8%B7%A8%E5%AE%8C%E6%A0%8F%E5%B0%B1%E7%BB%93%E6%9D%9F%E4%BA%86&sa=fyb_news",
-      "publishedAt": "2026-11-29T06:42:30.702Z",
-      "fetchedAt": "2026-11-29T06:42:30.702Z",
-      "topic": "生活方式"
+      "url": "https://m.baidu.com/s?word=%E4%BF%9D%E6%8A%A4%E5%A5%BD%E4%BC%A0%E6%89%BF%E5%A5%BD%E5%88%A9%E7%94%A8%E5%A5%BD%E9%9D%9E%E7%89%A9%E8%B4%A8%E6%96%87%E5%8C%96%E9%81%97%E4%BA%A7&sa=fyb_news",
+      "publishedAt": "2026-11-30T07:24:30.406Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
+      "topic": "文化"
+    },
+    {
+      "title": "刘震云《咸的玩笑》获评为2026花地文学榜“年度长篇小说”",
+      "summary": "中新网广州11月29日电 (记者 孙秋霞)2026花地文学榜年度盛典28日在位于广州荔湾区的“船台1914”举行，刘震云、鲁敏、刘年、谢冕、南帆、刘楚昕分获…",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/11-29/10739551.shtml",
+      "publishedAt": "2026-11-29T05:17:27.000Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
+      "topic": "文化"
+    },
+    {
+      "title": "Google 因违规暂停比利时的数据中心项目建设",
+      "summary": "Google 暂停了比利时 Farciennes 的数据中心项目建设，当地政府称该项目属于违规建设。当地政府发言人 Nicolas Yernaux 称，Go…",
+      "source": "Solidot科技",
+      "url": "https://www.solidot.org/story?sid=86024",
+      "publishedAt": "2026-11-30T05:57:05.000Z",
+      "fetchedAt": "2026-11-30T07:24:30.406Z",
+      "topic": "科技"
     }
   ]
 }
