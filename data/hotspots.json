@@ -1,97 +1,97 @@
 {
-  "updatedAt": "2026-12-04T00:37:44.257Z",
+  "updatedAt": "2026-12-05T06:58:51.846Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
     {
-      "title": "国家自然博物馆推出科普电影《原始人出没》",
-      "summary": "中新网北京12月3日电 (记者 吕少威)由国家自然博物馆出品、中影动画产业有限公司承制的古人类科普电影《原始人出没》全国启幕礼2日在北京中影国际影城举行。来…",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741922.shtml",
-      "publishedAt": "2026-12-03T06:05:24.000Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
-      "topic": "文化"
-    },
-    {
-      "title": "教师在帮助学生解难题上优于 AI",
-      "summary": "一项研究显示，人类教师在帮助学生解数学难题上优于 AI 工具。参与研究的学生年龄在 16-18 岁之间，来自一所英国的高中后两年制学院（sixth-form…",
-      "source": "Solidot科技",
-      "url": "https://www.solidot.org/story?sid=86056",
-      "publishedAt": "2026-12-02T14:58:23.000Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
-      "topic": "社会"
-    },
-    {
-      "title": "AI动画片《千秋诗颂》为中华优秀传统文化打开新的叙事空间",
-      "summary": "中新网北京12月3日电 五集视频AI动画片《千秋诗颂》，聚焦国家统编语文教材中的200首古诗词，推出《山行》《送元二使安西》《江雪》《春晓》《塞下曲》，讲述…",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-03/10741961.shtml",
-      "publishedAt": "2026-12-03T06:41:04.000Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
+      "title": "中国消费科技市场多品类实现增长 AI、机器人亮眼",
+      "summary": "中新网深圳12月5日电 (记者 索有为)全球知名的消费电子、家用电器及未来科技盛会——柏林国际电子消费品展览会(IFA Berlin)12月4日在深圳举行媒…",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/dwq/2026/12-05/10743242.shtml",
+      "publishedAt": "2026-12-05T05:10:20.000Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
       "topic": "科技"
     },
     {
-      "title": "第十届上海体博会开幕 上海体育产业2025年总规模突破3361亿元",
-      "summary": "中新网上海12月3日电(记者 缪璐)2026上海国际赛事文化及体育用品博览会(简称“上海体博会”)3日在上海世博展览馆开幕。作为上海体育消费季核心项目，本届…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742155.shtml",
-      "publishedAt": "2026-12-03T10:14:38.000Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
-      "topic": "文化"
-    },
-    {
-      "title": "当骗局“混进”大学生活，高校师生如何应对",
-      "summary": "来自公开可信来源的最新资讯，点击可查看原文。",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742423.shtml",
-      "publishedAt": "2026-12-03T23:21:27.000Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
+      "title": "浙江宁波发现中国目前年代最早、埋藏最深海岸贝丘遗址",
+      "summary": "中新社宁波12月4日电 (林波)万年云湖遗址重大考古发现新闻发布会12月4日在浙江宁波举行。会上，中国社会科学院学部委员、一级研究员，宁波地域文明探源工程首…",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742985.shtml",
+      "publishedAt": "2026-12-04T12:14:45.000Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
       "topic": "社会"
     },
     {
-      "title": "美国驻菲律宾大使馆因“可疑包裹”短暂闭馆后恢复正常",
-      "summary": "中新社马尼拉12月4日电 (记者 周璟)美国驻菲律宾大使馆3日称，因一件“可疑包裹”触发安全警报，使馆紧急闭馆并暂停领事服务。菲律宾警方随后派出排爆小组检查…",
+      "title": "文化观察：云湖遗址对世界海洋文化研究意味着什么？",
+      "summary": "中新网宁波12月5日电(林波)12月4日，万年云湖遗址重大考古发现新闻发布会在浙江宁波举行。会上，中国社会科学院学部委员、一级研究员，宁波地域文明探源工程首…",
       "source": "中新网",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742413.shtml",
-      "publishedAt": "2026-12-03T23:07:50.000Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-05/10743243.shtml",
+      "publishedAt": "2026-12-05T05:12:00.000Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
       "topic": "社会"
     },
     {
-      "title": "三亚：依托亚沙会建立亚洲体育合作网络",
-      "summary": "中新网三亚12月3日电 (张月和)第六届亚洲沙滩运动会(简称“亚沙会”)总结表彰大会3日在海南三亚举行。海南省委常委、三亚市委书记王祺扬表示，三亚将依托亚沙…",
+      "title": "全国“城超”年度门票总收入超1亿元",
+      "summary": "12月3日，2026社会足球(城市联赛)新闻发布会在北京举办。据了解，2026年，全国“城超”年度门票总收入突破1亿元。",
       "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-03/10742152.shtml",
-      "publishedAt": "2026-12-03T10:08:51.000Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
-      "topic": "文化"
+      "url": "https://www.chinanews.com.cn/ty/2026/12-04/10742719.shtml",
+      "publishedAt": "2026-12-04T07:12:55.000Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
+      "topic": "社会"
     },
     {
-      "title": "美国男性的睾酮水平过去十年略有上升",
-      "summary": "根据最新研究，美国男性体内的睾酮水平过去十年略有上升。研究人员对逾 4400 名成年男性的数据分析后发现，2021-2023 年间 20 岁以上男性的平均总…",
+      "title": "亚马逊限制销售 AI 玩具",
+      "summary": "在多项调查发现 AI 玩具会向儿童提供危险或性暗示信息之后，亚马逊宣布 AI 儿童玩具在其平台上架前需通过 一个旨在增强安全性的预审批要求。AI 玩具商家必…",
       "source": "Solidot科技",
-      "url": "https://www.solidot.org/story?sid=86069",
-      "publishedAt": "2026-12-03T13:25:53.000Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
+      "url": "https://www.solidot.org/story?sid=86077",
+      "publishedAt": "2026-12-04T09:31:26.000Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
+      "topic": "社会"
+    },
+    {
+      "title": "作家陈楸帆：好的故事很难由AI写出来",
+      "summary": "中新网北京12月4日电(记者 上官云)来到陌生的城市，请AI推荐美食；想查资料，问问AI……对科幻作家陈楸帆来说，眼下，人工智能已经在他的生活里留下了许多痕迹。",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-04/10742767.shtml",
+      "publishedAt": "2026-12-04T08:00:23.000Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
       "topic": "科技"
     },
     {
-      "title": "自动锁敌自动毁伤！智能化枪械亮相",
+      "title": "2026国际汽联会员代表大会及颁奖活动将首次落户中国",
+      "summary": "中新网上海12月4日电 (记者 缪璐)上海市体育局4日发布消息称，2026国际汽车联合会(FIA)会员代表大会及颁奖活动将于12月8日至12日在上海举行。这…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-04/10743086.shtml",
+      "publishedAt": "2026-12-04T14:18:26.000Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
+      "topic": "文化"
+    },
+    {
+      "title": "比特币币值跌至 5 万美元",
+      "summary": "NSA 等机构以及 OpenAI、Anthropic、Google 和微软等公司都在呼吁立即转向后量子加密，引发了公众对目前使用的加密系统存在弱点的担忧，在…",
+      "source": "Solidot科技",
+      "url": "https://www.solidot.org/story?sid=86075",
+      "publishedAt": "2026-12-04T07:53:51.000Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
+      "topic": "科技"
+    },
+    {
+      "title": "蜜雪冰城开始搞AI了",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E8%87%AA%E5%8A%A8%E9%94%81%E6%95%8C%E8%87%AA%E5%8A%A8%E6%AF%81%E4%BC%A4%EF%BC%81%E6%99%BA%E8%83%BD%E5%8C%96%E6%9E%AA%E6%A2%B0%E4%BA%AE%E7%9B%B8&sa=fyb_news",
-      "publishedAt": "2026-12-04T00:37:44.257Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
+      "url": "https://m.baidu.com/s?word=%E8%9C%9C%E9%9B%AA%E5%86%B0%E5%9F%8E%E5%BC%80%E5%A7%8B%E6%90%9EAI%E4%BA%86&sa=fyb_news",
+      "publishedAt": "2026-12-05T06:58:51.846Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
       "topic": "科技"
     },
     {
-      "title": "总书记多次引用这句诗",
+      "title": "AI吓跌了比特币",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E6%80%BB%E4%B9%A6%E8%AE%B0%E5%A4%9A%E6%AC%A1%E5%BC%95%E7%94%A8%E8%BF%99%E5%8F%A5%E8%AF%97&sa=fyb_news",
-      "publishedAt": "2026-12-04T00:37:44.257Z",
-      "fetchedAt": "2026-12-04T00:37:44.257Z",
-      "topic": "综合"
+      "url": "https://m.baidu.com/s?word=AI%E5%90%93%E8%B7%8C%E4%BA%86%E6%AF%94%E7%89%B9%E5%B8%81&sa=fyb_news",
+      "publishedAt": "2026-12-05T06:58:51.846Z",
+      "fetchedAt": "2026-12-05T06:58:51.846Z",
+      "topic": "科技"
     }
   ]
 }
