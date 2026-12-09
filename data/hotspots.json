@@ -1,16 +1,25 @@
 {
-  "updatedAt": "2026-12-08T10:30:14.302Z",
+  "updatedAt": "2026-12-09T10:39:50.408Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
     {
-      "title": "从“留住观众”到“加速出海” 业界人士三亚探寻电影新路径",
-      "summary": "中新网三亚12月8日电(记者 张茜翼)当AI进入创作、市场格局不断变化，电影靠什么把人留在影院？",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744825.shtml",
-      "publishedAt": "2026-12-08T06:57:55.000Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
-      "topic": "科技"
+      "title": "国际SOS发布《2027年度全球风险展望》报告",
+      "summary": "中新网北京12月9日电(记者 韩禹)日前，。报告指出，地缘政治紧张局势、极端天气、网络攻击、人工智能生成的虚假信息以及员工健康压力等风险日益交织，可能对企业…",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745599.shtml",
+      "publishedAt": "2026-12-09T10:24:03.000Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "topic": "社会"
+    },
+    {
+      "title": "徐州经开区：让创新成果长在产业链上",
+      "summary": "一枚仅重2至5克的智能戒指，凭借医疗级透射式血氧检测技术，在50米潜水标准下实现全场景无感佩戴。上个月，这款由徐州经开区一家医疗企业自主研发的家用健康穿戴设…",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745663.shtml",
+      "publishedAt": "2026-12-09T10:27:55.000Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "topic": "社会"
     },
     {
       "title": "纽约时报收购 Letterboxd，承诺保持免费",
@@ -18,79 +27,70 @@
       "source": "Solidot科技",
       "url": "https://www.solidot.org/story?sid=86107",
       "publishedAt": "2026-12-08T06:24:30.000Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
       "topic": "科技"
     },
     {
-      "title": "报告称：中国电影行业处于深刻调整期，关键在于提高优质供给",
-      "summary": "中新网三亚12月8日电 (张月和)第八届海南岛国际电影节金椰主论坛7日在三亚举行，中国电影资料馆副馆长、中国电影艺术研究中心副主任陆亮现场发布《2026年中…",
+      "title": "VR演唱会、赛事直播、AI漫剧，影院还能看什么？",
+      "summary": "VR演唱会、赛事直播、AI漫剧进影厅，武汉影院不再只能看电影",
       "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-08/10744708.shtml",
-      "publishedAt": "2026-12-08T03:08:39.000Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745527.shtml",
+      "publishedAt": "2026-12-09T07:21:55.000Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "topic": "科技"
+    },
+    {
+      "title": "业界人士聚海南共探影视版权出海如何实现生态协同",
+      "summary": "中新网三亚12月9日电 (龚向达)第八届海南岛国际电影节正在三亚举行。在影视文化IP出海产业生态合作交流会上，多位业界人士认为，中国影视文化IP出海正从内容…",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745489.shtml",
+      "publishedAt": "2026-12-09T06:49:03.000Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
       "topic": "文化"
     },
     {
-      "title": "电影《悲惨世界》总票房破1000万元",
-      "summary": "12月8日，据猫眼专业版数据，电影《悲惨世界》上映5天，总票房破1000万​​​元。",
+      "title": "“村超”海外交流合作站在美国签约成立",
+      "summary": "中新网贵阳12月9日电(记者 袁超)记者9日从贵州“村超”体育产业集团获悉，贵州“村超”体育产业集团与美国AGS草坪有限公司战略合作签约仪式日前在美国洛杉矶…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745374.shtml",
+      "publishedAt": "2026-12-09T03:12:07.000Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "topic": "文化"
+    },
+    {
+      "title": "奔忙有力量、运动暖朝阳——2026朝阳区新就业群体运动会收官",
+      "summary": "中新网北京12月8日电 11月中旬开幕、历时20天的2026朝阳区新就业群体运动会日前收官。活动走进商场、商圈、园区，联动7处工会驿站、3处特色健身体验区，…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745165.shtml",
+      "publishedAt": "2026-12-08T13:55:44.000Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "topic": "社会"
+    },
+    {
+      "title": "水箱厂改给AI降温 三星1000亿买了",
+      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
+      "source": "百度热榜",
+      "url": "https://m.baidu.com/s?word=%E6%B0%B4%E7%AE%B1%E5%8E%82%E6%94%B9%E7%BB%99AI%E9%99%8D%E6%B8%A9+%E4%B8%89%E6%98%9F1000%E4%BA%BF%E4%B9%B0%E4%BA%86&sa=fyb_news",
+      "publishedAt": "2026-12-09T10:39:50.408Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "topic": "科技"
+    },
+    {
+      "title": "马斯克：AI奇点已经到来",
+      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
+      "source": "百度热榜",
+      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9AAI%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%88%B0%E6%9D%A5&sa=fyb_news",
+      "publishedAt": "2026-12-09T10:39:50.408Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "topic": "科技"
+    },
+    {
+      "title": "利通科技：拟3000万元-5000万元回购公司股份，回购价不超20元/股",
+      "summary": "来自公开可信来源的最新资讯，点击可查看原文。",
       "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15423330.html",
-      "publishedAt": "2026-12-08T09:59:18.000Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
-      "topic": "科技"
-    },
-    {
-      "title": "宁夏银川探路算力词元化交易",
-      "summary": "中新网银川12月8日电 (记者 李佩珊)12月8日，宁夏银川市词元运营服务平台上线次日，银川AIGC数字文化产业基地工位上几乎没空位，几个团队正围着电脑赶制…",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
-      "publishedAt": "2026-12-08T09:38:40.000Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
-      "topic": "科技"
-    },
-    {
-      "title": "第三十届沙县小吃产业发展论坛举行 聚焦非遗小吃数智化转型与品牌出海",
-      "summary": "中新网福建沙县12月8日电 (雷朝良)第三十届沙县小吃产业发展论坛8日在福建省三明市沙县区举行。来自疾控科研机构、高等院校、食品加工及大健康供应链领域的专家…",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744995.shtml",
-      "publishedAt": "2026-12-08T09:36:24.000Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
-      "topic": "文化"
-    },
-    {
-      "title": "“中华体育精神大讲堂”走进中关村三小 于子迪分享泳者逐梦故事",
-      "summary": "中新网北京12月7日电(记者 国璇) “中华体育精神大讲堂”校园宣讲活动、“冠军体育课”运动员进校园活动7日走进北京市海淀区中关村第三小学。在2026年世界…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744500.shtml",
-      "publishedAt": "2026-12-07T13:03:32.000Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
-      "topic": "文化"
-    },
-    {
-      "title": "中国篮球城市冠军联赛冠亚军决赛首回合 广东中山队拔得头筹",
-      "summary": "中新网中山12月7日电(记者 张璐)2026年中国篮球城市冠军联赛(简称“赛事”)冠亚军决赛首回合比赛6日晚在中山体育馆打响，广东中山队坐镇主场，以99:7…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-07/10744379.shtml",
-      "publishedAt": "2026-12-07T09:51:16.000Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
-      "topic": "文化"
-    },
-    {
-      "title": "微软AI CEO：我们是故意落后的",
-      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
-      "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E5%BE%AE%E8%BD%AFAI+CEO%EF%BC%9A%E6%88%91%E4%BB%AC%E6%98%AF%E6%95%85%E6%84%8F%E8%90%BD%E5%90%8E%E7%9A%84&sa=fyb_news",
-      "publishedAt": "2026-12-08T10:30:14.302Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
-      "topic": "科技"
-    },
-    {
-      "title": "像“保温杯”的无人机你见过吗",
-      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
-      "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E5%83%8F%E2%80%9C%E4%BF%9D%E6%B8%A9%E6%9D%AF%E2%80%9D%E7%9A%84%E6%97%A0%E4%BA%BA%E6%9C%BA%E4%BD%A0%E8%A7%81%E8%BF%87%E5%90%97&sa=fyb_news",
-      "publishedAt": "2026-12-08T10:30:14.302Z",
-      "fetchedAt": "2026-12-08T10:30:14.302Z",
+      "url": "https://www.jiemian.com/article/15427788.html",
+      "publishedAt": "2026-12-09T10:09:17.000Z",
+      "fetchedAt": "2026-12-09T10:39:50.408Z",
       "topic": "科技"
     }
   ]
