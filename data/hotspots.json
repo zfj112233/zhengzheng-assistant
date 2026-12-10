@@ -1,42 +1,15 @@
 {
-  "updatedAt": "2026-12-09T10:39:50.408Z",
+  "updatedAt": "2026-12-10T13:55:52.580Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
-    {
-      "title": "国际SOS发布《2027年度全球风险展望》报告",
-      "summary": "中新网北京12月9日电(记者 韩禹)日前，。报告指出，地缘政治紧张局势、极端天气、网络攻击、人工智能生成的虚假信息以及员工健康压力等风险日益交织，可能对企业…",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/gj/2026/12-09/10745599.shtml",
-      "publishedAt": "2026-12-09T10:24:03.000Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
-      "topic": "社会"
-    },
-    {
-      "title": "徐州经开区：让创新成果长在产业链上",
-      "summary": "一枚仅重2至5克的智能戒指，凭借医疗级透射式血氧检测技术，在50米潜水标准下实现全场景无感佩戴。上个月，这款由徐州经开区一家医疗企业自主研发的家用健康穿戴设…",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745663.shtml",
-      "publishedAt": "2026-12-09T10:27:55.000Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
-      "topic": "社会"
-    },
-    {
-      "title": "纽约时报收购 Letterboxd，承诺保持免费",
-      "summary": "纽约时报以 3.3 亿美元从加拿大科技控股公司 Tiny 收购了电影社交目录应用 Letterboxd。Letterboxd 成立于 2011 年总部位于新…",
-      "source": "Solidot科技",
-      "url": "https://www.solidot.org/story?sid=86107",
-      "publishedAt": "2026-12-08T06:24:30.000Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
-      "topic": "科技"
-    },
     {
       "title": "VR演唱会、赛事直播、AI漫剧，影院还能看什么？",
       "summary": "VR演唱会、赛事直播、AI漫剧进影厅，武汉影院不再只能看电影",
       "source": "中新网文化",
       "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745527.shtml",
       "publishedAt": "2026-12-09T07:21:55.000Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
       "topic": "科技"
     },
     {
@@ -45,53 +18,80 @@
       "source": "中新网文化",
       "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745489.shtml",
       "publishedAt": "2026-12-09T06:49:03.000Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
       "topic": "文化"
     },
     {
-      "title": "“村超”海外交流合作站在美国签约成立",
-      "summary": "中新网贵阳12月9日电(记者 袁超)记者9日从贵州“村超”体育产业集团获悉，贵州“村超”体育产业集团与美国AGS草坪有限公司战略合作签约仪式日前在美国洛杉矶…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745374.shtml",
-      "publishedAt": "2026-12-09T03:12:07.000Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
-      "topic": "文化"
-    },
-    {
-      "title": "奔忙有力量、运动暖朝阳——2026朝阳区新就业群体运动会收官",
-      "summary": "中新网北京12月8日电 11月中旬开幕、历时20天的2026朝阳区新就业群体运动会日前收官。活动走进商场、商圈、园区，联动7处工会驿站、3处特色健身体验区，…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-08/10745165.shtml",
-      "publishedAt": "2026-12-08T13:55:44.000Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "title": "机器人、智能座舱等多款未来出行黑科技亮相沈阳",
+      "summary": "中新社沈阳12月10日电 (记者 李晛)第二届沈汽创新日暨沈汽宝马未来出行创新挑战赛决赛10日在沈阳启幕，多款汽车领域前沿硬核科技集中亮相。",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
+      "publishedAt": "2026-12-10T13:37:58.000Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
       "topic": "社会"
     },
     {
-      "title": "水箱厂改给AI降温 三星1000亿买了",
-      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
-      "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E6%B0%B4%E7%AE%B1%E5%8E%82%E6%94%B9%E7%BB%99AI%E9%99%8D%E6%B8%A9+%E4%B8%89%E6%98%9F1000%E4%BA%BF%E4%B9%B0%E4%BA%86&sa=fyb_news",
-      "publishedAt": "2026-12-09T10:39:50.408Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
-      "topic": "科技"
+      "title": "2026—2027赛季国际剑联花剑世界杯将在上海举行",
+      "summary": "中新网上海12月9日电 (记者 缪璐)2026—2027赛季国际剑联花剑世界杯(上海站)赛事发布会9日在上海松江举行。来自52个国家和地区的519名运动员将…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745741.shtml",
+      "publishedAt": "2026-12-09T12:30:13.000Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "topic": "文化"
     },
     {
-      "title": "马斯克：AI奇点已经到来",
-      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
-      "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9AAI%E5%A5%87%E7%82%B9%E5%B7%B2%E7%BB%8F%E5%88%B0%E6%9D%A5&sa=fyb_news",
-      "publishedAt": "2026-12-09T10:39:50.408Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
-      "topic": "科技"
+      "title": "重庆金佛山冰雪季启幕 奥运冠军徐梦桃领衔首滑",
+      "summary": "中新网重庆12月9日电 (记者 何蓬磊)12月9日，2026年金佛山国际旅游文化节暨重庆农商行第二十八届金佛山冰雪季在重庆市南川区金佛山北坡滑雪场启动。本届…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745640.shtml",
+      "publishedAt": "2026-12-09T09:37:54.000Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "topic": "文化"
     },
     {
-      "title": "利通科技：拟3000万元-5000万元回购公司股份，回购价不超20元/股",
-      "summary": "来自公开可信来源的最新资讯，点击可查看原文。",
+      "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
+      "summary": "总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该…",
+      "source": "Solidot科技",
+      "url": "https://www.solidot.org/story?sid=86130",
+      "publishedAt": "2026-12-10T06:29:36.000Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "topic": "社会"
+    },
+    {
+      "title": "内蒙古高校30名师生赴民族文化宫、蒙藏学校旧址开展研学",
+      "summary": "12月10日，研学师生在民族文化宫参观。中新网记者 刘文华 摄 12月10日，研学师生在民族文化宫参观。中新网记者 刘文华 摄 12月10日，研学师生在民族…",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746474.shtml",
+      "publishedAt": "2026-12-10T13:47:48.000Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "topic": "社会"
+    },
+    {
+      "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
+      "summary": "商务部新闻发言人表示，相关法案计划进一步加严芯片和算力对华出口管制，胁迫第三方配合美对华设限，并炮制所谓“模型提取攻击行为”，威胁施加制裁和限制，性质极其恶…",
       "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15427788.html",
-      "publishedAt": "2026-12-09T10:09:17.000Z",
-      "fetchedAt": "2026-12-09T10:39:50.408Z",
+      "url": "https://www.jiemian.com/article/15433202.html",
+      "publishedAt": "2026-12-10T12:37:37.000Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
       "topic": "科技"
+    },
+    {
+      "title": "网红让老人喝西梅汁致其腹泻并录像",
+      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
+      "source": "百度热榜",
+      "url": "https://m.baidu.com/s?word=%E7%BD%91%E7%BA%A2%E8%AE%A9%E8%80%81%E4%BA%BA%E5%96%9D%E8%A5%BF%E6%A2%85%E6%B1%81%E8%87%B4%E5%85%B6%E8%85%B9%E6%B3%BB%E5%B9%B6%E5%BD%95%E5%83%8F&sa=fyb_news",
+      "publishedAt": "2026-12-10T13:55:52.580Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "topic": "社会"
+    },
+    {
+      "title": "老人流感不发烧反而更危险",
+      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
+      "source": "百度热榜",
+      "url": "https://m.baidu.com/s?word=%E8%80%81%E4%BA%BA%E6%B5%81%E6%84%9F%E4%B8%8D%E5%8F%91%E7%83%A7%E5%8F%8D%E8%80%8C%E6%9B%B4%E5%8D%B1%E9%99%A9&sa=fyb_news",
+      "publishedAt": "2026-12-10T13:55:52.580Z",
+      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "topic": "社会"
     }
   ]
 }
