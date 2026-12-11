@@ -1,51 +1,42 @@
 {
-  "updatedAt": "2026-12-10T13:55:52.580Z",
+  "updatedAt": "2026-12-11T14:28:24.544Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
     {
-      "title": "VR演唱会、赛事直播、AI漫剧，影院还能看什么？",
-      "summary": "VR演唱会、赛事直播、AI漫剧进影厅，武汉影院不再只能看电影",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745527.shtml",
-      "publishedAt": "2026-12-09T07:21:55.000Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
-      "topic": "科技"
-    },
-    {
-      "title": "业界人士聚海南共探影视版权出海如何实现生态协同",
-      "summary": "中新网三亚12月9日电 (龚向达)第八届海南岛国际电影节正在三亚举行。在影视文化IP出海产业生态合作交流会上，多位业界人士认为，中国影视文化IP出海正从内容…",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-09/10745489.shtml",
-      "publishedAt": "2026-12-09T06:49:03.000Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
-      "topic": "文化"
-    },
-    {
-      "title": "机器人、智能座舱等多款未来出行黑科技亮相沈阳",
-      "summary": "中新社沈阳12月10日电 (记者 李晛)第二届沈汽创新日暨沈汽宝马未来出行创新挑战赛决赛10日在沈阳启幕，多款汽车领域前沿硬核科技集中亮相。",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746463.shtml",
-      "publishedAt": "2026-12-10T13:37:58.000Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "title": "连续两年纳入民生实事 江西扎实推进“口袋体育公园”建设",
+      "summary": "中新网南昌12月11日电 (记者 刘力鑫)“我现在每天来这锻炼两次，有时打球，有时使用健身器材。”在位于江西南昌的九洲高架桥下“口袋体育公园”，市民邓小兰告…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746803.shtml",
+      "publishedAt": "2026-12-11T05:33:18.000Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
       "topic": "社会"
     },
     {
-      "title": "2026—2027赛季国际剑联花剑世界杯将在上海举行",
-      "summary": "中新网上海12月9日电 (记者 缪璐)2026—2027赛季国际剑联花剑世界杯(上海站)赛事发布会9日在上海松江举行。来自52个国家和地区的519名运动员将…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745741.shtml",
-      "publishedAt": "2026-12-09T12:30:13.000Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "title": "电影《悲惨世界》票房突破2000万元",
+      "summary": "据灯塔专业版实时数据，截至12月11日21时13分，影片《悲惨世界》票房突破2000万元。​​​",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15439241.html",
+      "publishedAt": "2026-12-11T13:16:47.000Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "topic": "科技"
+    },
+    {
+      "title": "浙江东阳：借微短剧拓宽两岸文化交流新空间",
+      "summary": "中新网金华12月11日电 (刘子琳 郭炜姗 王特桑)一部微短剧，如何成为两岸青年交流的纽带？在浙江东阳横店，影视产业正为两岸文化交流提供新的合作空间。",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747092.shtml",
+      "publishedAt": "2026-12-11T11:09:04.000Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
       "topic": "文化"
     },
     {
-      "title": "重庆金佛山冰雪季启幕 奥运冠军徐梦桃领衔首滑",
-      "summary": "中新网重庆12月9日电 (记者 何蓬磊)12月9日，2026年金佛山国际旅游文化节暨重庆农商行第二十八届金佛山冰雪季在重庆市南川区金佛山北坡滑雪场启动。本届…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-09/10745640.shtml",
-      "publishedAt": "2026-12-09T09:37:54.000Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "title": "（走进中国乡村）“最佳旅游乡村”浙江径山村 茶产业促文旅融合",
+      "summary": "中新社杭州12月11日电 题：“最佳旅游乡村”浙江径山村 茶产业促文旅融合",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747177.shtml",
+      "publishedAt": "2026-12-11T14:14:30.000Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
       "topic": "文化"
     },
     {
@@ -54,44 +45,53 @@
       "source": "Solidot科技",
       "url": "https://www.solidot.org/story?sid=86130",
       "publishedAt": "2026-12-10T06:29:36.000Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
       "topic": "社会"
     },
     {
-      "title": "内蒙古高校30名师生赴民族文化宫、蒙藏学校旧址开展研学",
-      "summary": "12月10日，研学师生在民族文化宫参观。中新网记者 刘文华 摄 12月10日，研学师生在民族文化宫参观。中新网记者 刘文华 摄 12月10日，研学师生在民族…",
+      "title": "山西“免费送戏下乡一万场”十年累计送戏16.6万余场",
+      "summary": "中新网太原12月11日电 (记者 杨静)免费送戏下乡一万场，是山西省连续十年、从未间断的省级文化民生实事，也是覆盖面最广、影响力最大、民众认可度最高的文化惠…",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747047.shtml",
+      "publishedAt": "2026-12-11T10:24:40.000Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "topic": "社会"
+    },
+    {
+      "title": "全球多地政产学研代表共话广东体育产业发展",
+      "summary": "中新网广州12月11日电 (记者 张璐)第十届广东体育产业发展论坛10日在广东省奥林匹克体育中心举办，全球多地政产学研代表齐聚现场，为广东体育产业发展寻找“…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746894.shtml",
+      "publishedAt": "2026-12-11T07:47:13.000Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "topic": "文化"
+    },
+    {
+      "title": "手搓AI小猫月入超10万元 AI短视频渗透到宠物赛道",
+      "summary": "手搓AI小猫 月入超10万元",
       "source": "中新网",
-      "url": "https://www.chinanews.com.cn/tp/2026/12-10/10746474.shtml",
-      "publishedAt": "2026-12-10T13:47:48.000Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
-      "topic": "社会"
-    },
-    {
-      "title": "商务部新闻发言人就美国会将相关涉华消极法案纳入《2027财年国防授权法案》审议文本答记者问",
-      "summary": "商务部新闻发言人表示，相关法案计划进一步加严芯片和算力对华出口管制，胁迫第三方配合美对华设限，并炮制所谓“模型提取攻击行为”，威胁施加制裁和限制，性质极其恶…",
-      "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15433202.html",
-      "publishedAt": "2026-12-10T12:37:37.000Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746908.shtml",
+      "publishedAt": "2026-12-11T14:19:18.000Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
       "topic": "科技"
     },
     {
-      "title": "网红让老人喝西梅汁致其腹泻并录像",
+      "title": "谁是2026年最烂电影",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E7%BD%91%E7%BA%A2%E8%AE%A9%E8%80%81%E4%BA%BA%E5%96%9D%E8%A5%BF%E6%A2%85%E6%B1%81%E8%87%B4%E5%85%B6%E8%85%B9%E6%B3%BB%E5%B9%B6%E5%BD%95%E5%83%8F&sa=fyb_news",
-      "publishedAt": "2026-12-10T13:55:52.580Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
-      "topic": "社会"
+      "url": "https://m.baidu.com/s?word=%E8%B0%81%E6%98%AF2026%E5%B9%B4%E6%9C%80%E7%83%82%E7%94%B5%E5%BD%B1&sa=fyb_news",
+      "publishedAt": "2026-12-11T14:28:24.544Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "topic": "文化"
     },
     {
-      "title": "老人流感不发烧反而更危险",
+      "title": "吴克群回应被台当局扬言处罚",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E8%80%81%E4%BA%BA%E6%B5%81%E6%84%9F%E4%B8%8D%E5%8F%91%E7%83%A7%E5%8F%8D%E8%80%8C%E6%9B%B4%E5%8D%B1%E9%99%A9&sa=fyb_news",
-      "publishedAt": "2026-12-10T13:55:52.580Z",
-      "fetchedAt": "2026-12-10T13:55:52.580Z",
-      "topic": "社会"
+      "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%85%8B%E7%BE%A4%E5%9B%9E%E5%BA%94%E8%A2%AB%E5%8F%B0%E5%BD%93%E5%B1%80%E6%89%AC%E8%A8%80%E5%A4%84%E7%BD%9A&sa=fyb_news",
+      "publishedAt": "2026-12-11T14:28:24.544Z",
+      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "topic": "综合"
     }
   ]
 }
