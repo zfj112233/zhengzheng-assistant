@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T14:28:24.544Z",
+  "updatedAt": "2026-12-12T14:19:01.435Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
@@ -9,8 +9,17 @@
       "source": "中新网体育",
       "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746803.shtml",
       "publishedAt": "2026-12-11T05:33:18.000Z",
-      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "fetchedAt": "2026-12-12T14:19:01.435Z",
       "topic": "社会"
+    },
+    {
+      "title": "联动文旅业态 第七届庐山国际爱情电影周将打造爱情文旅场景",
+      "summary": "中新网南昌12月12日电(记者 李韵涵)12日，第七届庐山国际爱情电影周新闻发布会在南昌召开。记者从会上获悉，第七届庐山国际爱情电影周以“庐山相信爱”为主题…",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-12/10747407.shtml",
+      "publishedAt": "2026-12-12T06:28:31.000Z",
+      "fetchedAt": "2026-12-12T14:19:01.435Z",
+      "topic": "文化"
     },
     {
       "title": "电影《悲惨世界》票房突破2000万元",
@@ -22,6 +31,15 @@
       "topic": "科技"
     },
     {
+      "title": "（乡村行·看振兴）浙江乡村拔河邀请赛三进畲族镇 一根绳拉旺乡村产业",
+      "summary": "中新网丽水12月12日电(胡丰盛 黄晓俊)冬日寒意渐浓，浙江省丽水市老竹畲族镇却是热火朝天、人声鼎沸。12月11日至13日，由浙江省社会体育指导中心、浙江省…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747489.shtml",
+      "publishedAt": "2026-12-12T09:40:20.000Z",
+      "fetchedAt": "2026-12-12T14:19:01.435Z",
+      "topic": "社会"
+    },
+    {
       "title": "浙江东阳：借微短剧拓宽两岸文化交流新空间",
       "summary": "中新网金华12月11日电 (刘子琳 郭炜姗 王特桑)一部微短剧，如何成为两岸青年交流的纽带？在浙江东阳横店，影视产业正为两岸文化交流提供新的合作空间。",
       "source": "中新网文化",
@@ -31,49 +49,31 @@
       "topic": "文化"
     },
     {
-      "title": "（走进中国乡村）“最佳旅游乡村”浙江径山村 茶产业促文旅融合",
-      "summary": "中新社杭州12月11日电 题：“最佳旅游乡村”浙江径山村 茶产业促文旅融合",
+      "title": "育衡高等教育论坛在沪举办 共话教育强国与数智新财经高质量发展",
+      "summary": "中新网上海12月12日电 (记者 郑莹莹)“育衡高等教育论坛”——教育强国建设与数智新财经高质量发展研讨会12日在上海财经大学国家大学科技园举办。会议聚焦人…",
       "source": "中新网",
-      "url": "https://www.chinanews.com.cn/sh/2026/12-11/10747177.shtml",
-      "publishedAt": "2026-12-11T14:14:30.000Z",
-      "fetchedAt": "2026-12-11T14:28:24.544Z",
-      "topic": "文化"
-    },
-    {
-      "title": "上海公司称其超导托卡马克装置等离子体稳态运行三小时",
-      "summary": "总部位于上海的能量奇点发表新闻稿称，“全球首台全高温超导托卡马克洪荒70取得重大实验进展，成功实现 1000 万度、11339 秒稳态长脉冲等离子体运行。该…",
-      "source": "Solidot科技",
-      "url": "https://www.solidot.org/story?sid=86130",
-      "publishedAt": "2026-12-10T06:29:36.000Z",
-      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747612.shtml",
+      "publishedAt": "2026-12-12T14:06:52.000Z",
+      "fetchedAt": "2026-12-12T14:19:01.435Z",
       "topic": "社会"
     },
     {
-      "title": "山西“免费送戏下乡一万场”十年累计送戏16.6万余场",
-      "summary": "中新网太原12月11日电 (记者 杨静)免费送戏下乡一万场，是山西省连续十年、从未间断的省级文化民生实事，也是覆盖面最广、影响力最大、民众认可度最高的文化惠…",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-11/10747047.shtml",
-      "publishedAt": "2026-12-11T10:24:40.000Z",
-      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "title": "融通·汇智·创新——从深圳这场论坛，看教育科技人才一体化的“中国答案”",
+      "summary": "中新网深圳12月12日电 题：",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/txy/2026/12-12/10747576.shtml",
+      "publishedAt": "2026-12-12T13:19:47.000Z",
+      "fetchedAt": "2026-12-12T14:19:01.435Z",
       "topic": "社会"
     },
     {
-      "title": "全球多地政产学研代表共话广东体育产业发展",
-      "summary": "中新网广州12月11日电 (记者 张璐)第十届广东体育产业发展论坛10日在广东省奥林匹克体育中心举办，全球多地政产学研代表齐聚现场，为广东体育产业发展寻找“…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-11/10746894.shtml",
-      "publishedAt": "2026-12-11T07:47:13.000Z",
-      "fetchedAt": "2026-12-11T14:28:24.544Z",
+      "title": "五月天、王俊凯把演唱会搬进电影院",
+      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
+      "source": "百度热榜",
+      "url": "https://m.baidu.com/s?word=%E4%BA%94%E6%9C%88%E5%A4%A9%E3%80%81%E7%8E%8B%E4%BF%8A%E5%87%AF%E6%8A%8A%E6%BC%94%E5%94%B1%E4%BC%9A%E6%90%AC%E8%BF%9B%E7%94%B5%E5%BD%B1%E9%99%A2&sa=fyb_news",
+      "publishedAt": "2026-12-12T14:19:01.435Z",
+      "fetchedAt": "2026-12-12T14:19:01.435Z",
       "topic": "文化"
-    },
-    {
-      "title": "手搓AI小猫月入超10万元 AI短视频渗透到宠物赛道",
-      "summary": "手搓AI小猫 月入超10万元",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746908.shtml",
-      "publishedAt": "2026-12-11T14:19:18.000Z",
-      "fetchedAt": "2026-12-11T14:28:24.544Z",
-      "topic": "科技"
     },
     {
       "title": "谁是2026年最烂电影",
@@ -85,13 +85,13 @@
       "topic": "文化"
     },
     {
-      "title": "吴克群回应被台当局扬言处罚",
+      "title": "OpenAI CEO用新模型“求原谅”",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E5%90%B4%E5%85%8B%E7%BE%A4%E5%9B%9E%E5%BA%94%E8%A2%AB%E5%8F%B0%E5%BD%93%E5%B1%80%E6%89%AC%E8%A8%80%E5%A4%84%E7%BD%9A&sa=fyb_news",
-      "publishedAt": "2026-12-11T14:28:24.544Z",
-      "fetchedAt": "2026-12-11T14:28:24.544Z",
-      "topic": "综合"
+      "url": "https://m.baidu.com/s?word=OpenAI+CEO%E7%94%A8%E6%96%B0%E6%A8%A1%E5%9E%8B%E2%80%9C%E6%B1%82%E5%8E%9F%E8%B0%85%E2%80%9D&sa=fyb_news",
+      "publishedAt": "2026-12-12T14:19:01.435Z",
+      "fetchedAt": "2026-12-12T14:19:01.435Z",
+      "topic": "科技"
     }
   ]
 }
