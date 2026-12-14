@@ -1,16 +1,34 @@
 {
-  "updatedAt": "2026-12-13T12:43:19.678Z",
+  "updatedAt": "2026-12-14T13:23:21.372Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
+    {
+      "title": "第三期经济、社会及文化权利人才研修班学员感受义乌多元发展",
+      "summary": "12月14日，研修班成员在义乌国际商贸城6期了解AI陪伴机器人。中新社记者 王刚 摄 12月14日，研修班成员在义乌国际商贸城6期了解科技产品。中新社记者 …",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/tp/2026/12-14/10748625.shtml",
+      "publishedAt": "2026-12-14T13:10:16.000Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
+      "topic": "社会"
+    },
     {
       "title": "聚焦AI时代新电影工业 第八届海南岛国际电影节AI电影展落幕",
       "summary": "中新网海南三亚12月13日电 第八届海南岛国际电影节·AI电影展AI FILM GALA日前在三亚闭幕。本届AI电影展由海南岛国际电影节主办，AI艺术创新联…",
       "source": "中新网文化",
       "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747892.shtml",
       "publishedAt": "2026-12-13T09:52:07.000Z",
-      "fetchedAt": "2026-12-13T12:43:19.678Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
       "topic": "科技"
+    },
+    {
+      "title": "全球逾5000名“小勇士”齐聚深圳“以赛会友”",
+      "summary": "中新网深圳12月14日电 (记者 张璐)2026泰兰尼斯-斯巴达勇士儿童赛收官之战(简称“赛事”)12日至13日在深圳虹桥公园举行，吸引全球超过5000名小…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748141.shtml",
+      "publishedAt": "2026-12-14T02:46:04.000Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
+      "topic": "社会"
     },
     {
       "title": "光影架桥，和合共生：第八届海南岛国际电影节东南亚系列文化活动收官",
@@ -18,70 +36,61 @@
       "source": "中新网文化",
       "url": "https://www.chinanews.com.cn/cul/2026/12-13/10747830.shtml",
       "publishedAt": "2026-12-13T07:49:16.000Z",
-      "fetchedAt": "2026-12-13T12:43:19.678Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
       "topic": "文化"
     },
     {
-      "title": "（乡村行·看振兴）浙江乡村拔河邀请赛三进畲族镇 一根绳拉旺乡村产业",
-      "summary": "中新网丽水12月12日电(胡丰盛 黄晓俊)冬日寒意渐浓，浙江省丽水市老竹畲族镇却是热火朝天、人声鼎沸。12月11日至13日，由浙江省社会体育指导中心、浙江省…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-12/10747489.shtml",
-      "publishedAt": "2026-12-12T09:40:20.000Z",
-      "fetchedAt": "2026-12-13T12:43:19.678Z",
-      "topic": "社会"
-    },
-    {
-      "title": "育衡高等教育论坛在沪举办 共话教育强国与数智新财经高质量发展",
-      "summary": "中新网上海12月12日电 (记者 郑莹莹)“育衡高等教育论坛”——教育强国建设与数智新财经高质量发展研讨会12日在上海财经大学国家大学科技园举办。会议聚焦人…",
+      "title": "四川探索健全新就业群体劳动权益保障机制",
+      "summary": "中新网成都12月14日电 (单鹏)新就业群体是数字经济和平台企业催生出的新的劳动就业形态，在用工关系、管理模式、从业方式、报酬计价以及从业者流动等方面具有“…",
       "source": "中新网",
-      "url": "https://www.chinanews.com.cn/edu/2026/12-12/10747612.shtml",
-      "publishedAt": "2026-12-12T14:06:52.000Z",
-      "fetchedAt": "2026-12-12T14:19:01.435Z",
+      "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748591.shtml",
+      "publishedAt": "2026-12-14T12:49:05.000Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
       "topic": "社会"
     },
     {
-      "title": "融通·汇智·创新——从深圳这场论坛，看教育科技人才一体化的“中国答案”",
-      "summary": "中新网深圳12月12日电 题：",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/txy/2026/12-12/10747576.shtml",
-      "publishedAt": "2026-12-12T13:19:47.000Z",
-      "fetchedAt": "2026-12-12T14:19:01.435Z",
-      "topic": "社会"
-    },
-    {
-      "title": "五月天、王俊凯把演唱会搬进电影院",
-      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
-      "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E4%BA%94%E6%9C%88%E5%A4%A9%E3%80%81%E7%8E%8B%E4%BF%8A%E5%87%AF%E6%8A%8A%E6%BC%94%E5%94%B1%E4%BC%9A%E6%90%AC%E8%BF%9B%E7%94%B5%E5%BD%B1%E9%99%A2&sa=fyb_news",
-      "publishedAt": "2026-12-12T14:19:01.435Z",
-      "fetchedAt": "2026-12-12T14:19:01.435Z",
-      "topic": "文化"
-    },
-    {
-      "title": "2026年第五届全国游泳城市系列赛在山东青岛收官",
-      "summary": "中新网青岛12月13日电 (王禹)2026年第五届全国游泳城市系列赛(青岛站)13日在位于青岛市崂山区的青岛国信体育中心游泳跳水馆落下帷幕。至此，本届系列赛…",
+      "title": "广西“县超”延续群众足球底色 球员 “为家乡而战”",
+      "summary": "中新网南宁12月14日电(黄令妍)广西壮族自治区人民政府新闻办公室14日召开新闻发布会介绍，为进一步推动足球运动普及，以赛事带动体文旅商农融合发展，促进县域…",
       "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-13/10747777.shtml",
-      "publishedAt": "2026-12-13T05:20:40.000Z",
-      "fetchedAt": "2026-12-13T12:43:19.678Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-14/10748443.shtml",
+      "publishedAt": "2026-12-14T09:55:29.000Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
       "topic": "文化"
     },
     {
-      "title": "一组数据看经济蓬勃新动能",
+      "title": "发布会现场为地震遇难者默哀",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B%E7%BB%8F%E6%B5%8E%E8%93%AC%E5%8B%83%E6%96%B0%E5%8A%A8%E8%83%BD&sa=fyb_news",
-      "publishedAt": "2026-12-13T12:43:19.678Z",
-      "fetchedAt": "2026-12-13T12:43:19.678Z",
-      "topic": "科技"
+      "url": "https://m.baidu.com/s?word=%E5%8F%91%E5%B8%83%E4%BC%9A%E7%8E%B0%E5%9C%BA%E4%B8%BA%E5%9C%B0%E9%9C%87%E9%81%87%E9%9A%BE%E8%80%85%E9%BB%98%E5%93%80&sa=fyb_news",
+      "publishedAt": "2026-12-14T13:23:21.372Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
+      "topic": "社会"
     },
     {
-      "title": "OpenAI证明扩展黎曼猜想 仅一百多页",
+      "title": "会宁5.8级地震灾区已妥善安置受灾群众2180户7525人",
+      "summary": "12月14日，甘肃省举行新闻发布会，介绍会宁5.8级地震人员搜救和群众安置工作。记者从新闻发布会上了解到，目前已妥善安置受灾群众2180户、7525人，全力…",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15446212.html",
+      "publishedAt": "2026-12-14T12:38:29.000Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
+      "topic": "社会"
+    },
+    {
+      "title": "会宁5.8级地震已有142人得到救治",
+      "summary": "12月14日，甘肃省举行新闻发布会，介绍会宁5.8级地震人员搜救和群众安置工作。记者从发布会上了解到，截至12月14日18时，共救治伤员142人。入院治疗1…",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15446199.html",
+      "publishedAt": "2026-12-14T12:32:48.000Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
+      "topic": "社会"
+    },
+    {
+      "title": "AI 珍妮机",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=OpenAI%E8%AF%81%E6%98%8E%E6%89%A9%E5%B1%95%E9%BB%8E%E6%9B%BC%E7%8C%9C%E6%83%B3+%E4%BB%85%E4%B8%80%E7%99%BE%E5%A4%9A%E9%A1%B5&sa=fyb_news",
-      "publishedAt": "2026-12-13T12:43:19.678Z",
-      "fetchedAt": "2026-12-13T12:43:19.678Z",
+      "url": "https://m.baidu.com/s?word=AI+%E7%8F%8D%E5%A6%AE%E6%9C%BA&sa=fyb_news",
+      "publishedAt": "2026-12-14T13:23:21.372Z",
+      "fetchedAt": "2026-12-14T13:23:21.372Z",
       "topic": "科技"
     }
   ]
