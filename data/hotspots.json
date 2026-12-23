@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T06:09:18.928Z",
+  "updatedAt": "2026-12-23T05:30:44.273Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
@@ -13,49 +13,40 @@
       "topic": "社会"
     },
     {
-      "title": "AI来了，电影靠什么打动人",
-      "summary": "(深观察)",
+      "title": "改编自1947年同名电影 话剧《假凤虚凰》在沪首演",
+      "summary": "中新网上海12月22日电 (记者 王笈)作为第十二届上海国际喜剧节参演剧目，改编自1947年同名电影的话剧《假凤虚凰》21日晚在上海话剧艺术中心·艺术剧院首…",
       "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752182.shtml",
-      "publishedAt": "2026-12-21T01:10:16.000Z",
-      "fetchedAt": "2026-12-22T06:09:18.928Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752855.shtml",
+      "publishedAt": "2026-12-22T05:52:38.000Z",
+      "fetchedAt": "2026-12-23T05:30:44.273Z",
+      "topic": "文化"
+    },
+    {
+      "title": "6项智能化医疗器械国家标准发布",
+      "summary": "中新网12月23日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布《人工智能医疗器械 质量要求和评价 第2部分：数据集通用要求》…",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753392.shtml",
+      "publishedAt": "2026-12-23T03:42:33.000Z",
+      "fetchedAt": "2026-12-23T05:30:44.273Z",
+      "topic": "社会"
+    },
+    {
+      "title": "“大文学观”回应时代之问 “21世纪文学之星”助力青年作家成长",
+      "summary": "中新网长沙12月22日电 当人工智能介入创作、新媒体重构传播、新大众文艺强势崛起，文学工作者如何面对时代的挑战与机遇？日前第三届芙蓉文学双年榜·芙蓉文学盛典…",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-22/10753094.shtml",
+      "publishedAt": "2026-12-22T13:21:30.000Z",
+      "fetchedAt": "2026-12-23T05:30:44.273Z",
       "topic": "科技"
     },
     {
-      "title": "雨林入镜山海越疆 云南两部纪录短片摘亚洲国际电影节金鹮奖",
-      "summary": "中新网昆明12月21日电 (时文枝)云南省文联21日消息，2026第三届亚洲国际电影节金鹮奖颁奖典礼20日在珠海横琴举行。云南纪录片《遇见版纳生物多样性》《…",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752342.shtml",
-      "publishedAt": "2026-12-21T06:31:08.000Z",
-      "fetchedAt": "2026-12-22T06:09:18.928Z",
-      "topic": "文化"
-    },
-    {
-      "title": "吉林大学发布冰雪文化新书 推进冰雪运动普及",
-      "summary": "中新网长春12月21日电 (记者 郭佳)《向寒而生》新书发布会暨吉林大学冰雪运动微专业开课仪式21日在吉林大学举行。该书系统梳理全球冰雪文明发展脉络及冰雪运…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752580.shtml",
-      "publishedAt": "2026-12-21T14:20:13.000Z",
-      "fetchedAt": "2026-12-22T06:09:18.928Z",
-      "topic": "文化"
-    },
-    {
-      "title": "改编自1947年同名电影 话剧《假凤虚凰》在沪首演",
-      "summary": "中新网上海12月22日电 (记者 王笈)作为第十二届上海国际喜剧节参演剧目，改编自1947年同名电影的话剧《假凤虚凰》21日晚在上海话剧艺术中心·艺术剧院首…",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-22/10752855.shtml",
-      "publishedAt": "2026-12-22T05:52:38.000Z",
-      "fetchedAt": "2026-12-22T06:09:18.928Z",
-      "topic": "文化"
-    },
-    {
-      "title": "第五届广东省马术周暨第九届广东省马术联赛总决赛落幕",
-      "summary": "中新网深圳12月21日电 (记者 郭军)第五届广东省马术周暨第九届广东省马术联赛“香港赛马会杯”总决赛20日在深圳光明国际马术中心落下帷幕。为期两天的赛事集…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-21/10752388.shtml",
-      "publishedAt": "2026-12-21T08:10:24.000Z",
-      "fetchedAt": "2026-12-22T06:09:18.928Z",
-      "topic": "文化"
+      "title": "全球手机越卖越贵",
+      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
+      "source": "百度热榜",
+      "url": "https://m.baidu.com/s?word=%E5%85%A8%E7%90%83%E6%89%8B%E6%9C%BA%E8%B6%8A%E5%8D%96%E8%B6%8A%E8%B4%B5&sa=fyb_news",
+      "publishedAt": "2026-12-23T05:30:44.273Z",
+      "fetchedAt": "2026-12-23T05:30:44.273Z",
+      "topic": "科技"
     },
     {
       "title": "电影《五月天5525大电影：昨日重现》预售总票房破1000万",
@@ -76,22 +67,31 @@
       "topic": "娱乐"
     },
     {
-      "title": "家门口的蔬菜店卷走老人数百万",
+      "title": "乌鸦聚集说明要地震？不实",
       "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
       "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E5%AE%B6%E9%97%A8%E5%8F%A3%E7%9A%84%E8%94%AC%E8%8F%9C%E5%BA%97%E5%8D%B7%E8%B5%B0%E8%80%81%E4%BA%BA%E6%95%B0%E7%99%BE%E4%B8%87&sa=fyb_news",
-      "publishedAt": "2026-12-22T06:09:18.928Z",
-      "fetchedAt": "2026-12-22T06:09:18.928Z",
+      "url": "https://m.baidu.com/s?word=%E4%B9%8C%E9%B8%A6%E8%81%9A%E9%9B%86%E8%AF%B4%E6%98%8E%E8%A6%81%E5%9C%B0%E9%9C%87%EF%BC%9F%E4%B8%8D%E5%AE%9E&sa=fyb_news",
+      "publishedAt": "2026-12-23T05:30:44.273Z",
+      "fetchedAt": "2026-12-23T05:30:44.273Z",
       "topic": "社会"
     },
     {
-      "title": "《王牌对王牌》导演回应沈腾贾玲合体",
-      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
-      "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E3%80%8A%E7%8E%8B%E7%89%8C%E5%AF%B9%E7%8E%8B%E7%89%8C%E3%80%8B%E5%AF%BC%E6%BC%94%E5%9B%9E%E5%BA%94%E6%B2%88%E8%85%BE%E8%B4%BE%E7%8E%B2%E5%90%88%E4%BD%93&sa=fyb_news",
-      "publishedAt": "2026-12-22T06:09:18.928Z",
-      "fetchedAt": "2026-12-22T06:09:18.928Z",
-      "topic": "娱乐"
+      "title": "5省23支篮球队齐聚怒江大峡谷 体育为媒促“三交”",
+      "summary": "中新网云南怒江12月22日电 (和雄勇 王玉林)21日晚，2026年“民族团结杯”怒江大峡谷篮球邀请赛在云南省怒江州泸水市开幕。来自云南、湖南、四川、甘肃、…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-22/10753145.shtml",
+      "publishedAt": "2026-12-22T14:15:24.000Z",
+      "fetchedAt": "2026-12-23T05:30:44.273Z",
+      "topic": "文化"
+    },
+    {
+      "title": "国家体育总局部署四方面工作推动2027年体育事业高质量发展",
+      "summary": "新华社北京12月22日电(记者林德韧、季嘉东)2026年全国体育局长会议22日在京召开。会议总结了2026年工作，从四个方面谋划部署2027年重点任务，推进…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-22/10753006.shtml",
+      "publishedAt": "2026-12-22T10:34:04.000Z",
+      "fetchedAt": "2026-12-23T05:30:44.273Z",
+      "topic": "文化"
     }
   ]
 }
