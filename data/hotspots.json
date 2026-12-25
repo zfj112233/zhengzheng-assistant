@@ -1,96 +1,96 @@
 {
-  "updatedAt": "2026-12-24T05:35:50.449Z",
+  "updatedAt": "2026-12-25T05:23:03.868Z",
   "timezone": "Asia/Shanghai",
   "criteria": "Mainland-accessible Chinese news and hot-rank sources; ads, login pages, downloads, obvious clickbait, duplicates and stale items filtered.",
   "items": [
     {
-      "title": "上海试水用AI挖潜服务消费",
-      "summary": "文化旅游、教育教学、购物体验、养老服务被列为重点。",
-      "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15479628.html",
-      "publishedAt": "2026-12-24T05:19:00.000Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
-      "topic": "社会"
-    },
-    {
-      "title": "面向小学生发布寒假书目 专家学者探讨破解AI时代“阅读难”",
-      "summary": "中新网北京12月23日电 (记者 张素)人工智能(AI)时代，知识变得唾手可得，阅读对孩子是否依然具有意义？孩子们又该怎样与一本书真正“相遇”？",
+      "title": "百余个艺术品牌汇聚 第12届BIGGER艺术节（重庆站）启幕",
+      "summary": "中新网重庆12月24日电 (黄维正)12月24日至27日，第12届BIGGER艺术节(重庆站)在重庆金山意库文化创意产业园举行。来自13个国家、42座城市的…",
       "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753417.shtml",
-      "publishedAt": "2026-12-23T05:37:00.000Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
-      "topic": "社会"
-    },
-    {
-      "title": "《复联5》观影活动玩出“运动感” 影院变“多元宇宙”",
-      "summary": "中新网12月23日电 随着《复仇者联盟5》热映，近日，中影进口发行“银幕碰头计划”在北京举办“GIVE ME 5”宇宙碰头派对主题观影活动，以“电影+体育”…",
-      "source": "中新网文化",
-      "url": "https://www.chinanews.com.cn/cul/2026/12-23/10753670.shtml",
-      "publishedAt": "2026-12-23T11:54:54.000Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754372.shtml",
+      "publishedAt": "2026-12-24T13:54:36.000Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
       "topic": "文化"
     },
     {
-      "title": "1.6万亿增量市场来了 这6个城市先行落地",
-      "summary": "近日，国家发展改革委公布136项标志性重大应用场景项目清单，“数字家庭全产业链培育和开放场景”位列其中。建设项目为期三年，将在深圳、青岛、宁波、合肥、东莞、…",
+      "title": "看风景养身心，给生活添点“闲”（推动消费扩容提质）",
+      "summary": "夜游长江体验焕新，旅居康养小镇加快建设，生态村提质升级，文旅康养消费新场景不断涌现……记者走进多处出游目的地，观察文旅康养消费如何为美好生活增添色彩。",
       "source": "中新网",
-      "url": "https://www.chinanews.com.cn/cj/2026/12-24/10754026.shtml",
-      "publishedAt": "2026-12-24T03:56:38.000Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
-      "topic": "科技"
+      "url": "https://www.chinanews.com.cn/sh/2026/12-25/10754652.shtml",
+      "publishedAt": "2026-12-25T03:44:12.000Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
+      "topic": "文化"
     },
     {
-      "title": "马尾船政数字骑行公开赛收官",
-      "summary": "图源：中国体育报 本报讯12月20日，纪念福建船政创办160周年·马尾船政数字骑行公开赛线下总决赛在福州市马尾区中国船政文化园水镜广场举行。来自全国各地的优…",
-      "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753389.shtml",
-      "publishedAt": "2026-12-23T03:21:58.000Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
-      "topic": "科技"
+      "title": "财政部：明年将强化重点领域民生投入保障",
+      "summary": "记者从财政部了解到，2027年，我国将实施更加积极有效的财政政策，加力稳就业、稳企业、稳市场、稳预期，为经济持续向新向优向好发展和社会和谐稳定提供有力保障。",
+      "source": "中新网",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754666.shtml",
+      "publishedAt": "2026-12-25T03:43:24.000Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
+      "topic": "社会"
     },
     {
-      "title": "氧化过程无需硝酸，我国科学家取得己二酸合成技术新突破",
-      "summary": "12月24日，中国科学院大连化学物理研究所李灿院士团队研发的“离场电催化己二酸合成技术”在北京通过中国石油和化学工业联合会组织的科技成果评价，为我国传统己二…",
+      "title": "广东省教育发展“十五五”规划：前瞻布局具身智能、量子科技、第六代移动通信等前沿未来学科",
+      "summary": "来自公开可信来源的最新资讯，点击可查看原文。",
       "source": "界面新闻",
-      "url": "https://www.jiemian.com/article/15484117.html",
-      "publishedAt": "2026-12-24T05:04:08.000Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
-      "topic": "科技"
-    },
-    {
-      "title": "国家消防救援局通报五类严重火灾隐患整治进展",
-      "summary": "中新网12月24日电 国家消防救援局12月24日举行新闻发布会。会上，国家消防救援局新闻发言人、副局长宋树欣介绍，今年11月15日，国家消防救援局向社会公开…",
-      "source": "中新网",
-      "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754012.shtml",
-      "publishedAt": "2026-12-24T03:38:23.000Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
+      "url": "https://www.jiemian.com/article/15488614.html",
+      "publishedAt": "2026-12-25T04:26:52.000Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
       "topic": "社会"
     },
     {
-      "title": "人类七年解谜被AI用穷举秒了",
-      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
-      "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E4%BA%BA%E7%B1%BB%E4%B8%83%E5%B9%B4%E8%A7%A3%E8%B0%9C%E8%A2%ABAI%E7%94%A8%E7%A9%B7%E4%B8%BE%E7%A7%92%E4%BA%86&sa=fyb_news",
-      "publishedAt": "2026-12-24T05:35:50.449Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
-      "topic": "科技"
-    },
-    {
-      "title": "人民日报：教育不是把每一分钟都填满",
-      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
-      "source": "百度热榜",
-      "url": "https://m.baidu.com/s?word=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E6%95%99%E8%82%B2%E4%B8%8D%E6%98%AF%E6%8A%8A%E6%AF%8F%E4%B8%80%E5%88%86%E9%92%9F%E9%83%BD%E5%A1%AB%E6%BB%A1&sa=fyb_news",
-      "publishedAt": "2026-12-24T05:35:50.449Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
+      "title": "笔墨不枯燥 吉林大学共创式书法课圈粉学生",
+      "summary": "中新网长春12月24日电 (记者 郭佳)在吉林大学，书法课不总是从执笔、临摹开始。学生可以畅所欲言、大胆提问，也可以将自己的创意带进课堂；老师顺着年轻人的兴…",
+      "source": "中新网文化",
+      "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754093.shtml",
+      "publishedAt": "2026-12-24T09:10:52.000Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
       "topic": "社会"
     },
     {
-      "title": "吉林市冰雪季好戏连台：趣味赛事扎堆 大众乐享冰雪",
-      "summary": "中新网吉林12月23日电 (记者 苍雁 石洪宇)从雪仗赛、雪地足球，到抽冰猴、萌宠争霸赛……近段时间，吉林省吉林市在专业雪道之外密集推出雪地趣味赛事，激活冬…",
+      "title": "“密码危机”来临，深圳公司具备抗量子密码能力的芯片已批量出货",
+      "summary": "AI和量子计算引发的密码危机正在席卷全球，后量子密码迁移工作迫在眉睫。",
+      "source": "界面新闻",
+      "url": "https://www.jiemian.com/article/15480452.html",
+      "publishedAt": "2026-12-25T04:25:35.000Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
+      "topic": "科技"
+    },
+    {
+      "title": "灵活就业人员 住房公积金",
+      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
+      "source": "百度热榜",
+      "url": "https://m.baidu.com/s?word=%E7%81%B5%E6%B4%BB%E5%B0%B1%E4%B8%9A%E4%BA%BA%E5%91%98+%E4%BD%8F%E6%88%BF%E5%85%AC%E7%A7%AF%E9%87%91&sa=fyb_news",
+      "publishedAt": "2026-12-25T05:23:03.868Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
+      "topic": "社会"
+    },
+    {
+      "title": "美国经济衰退的“金丝雀”叫了",
+      "summary": "百度热榜话题，点击查看实时讨论与最新报道：",
+      "source": "百度热榜",
+      "url": "https://m.baidu.com/s?word=%E7%BE%8E%E5%9B%BD%E7%BB%8F%E6%B5%8E%E8%A1%B0%E9%80%80%E7%9A%84%E2%80%9C%E9%87%91%E4%B8%9D%E9%9B%80%E2%80%9D%E5%8F%AB%E4%BA%86&sa=fyb_news",
+      "publishedAt": "2026-12-25T05:23:03.868Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
+      "topic": "公共新闻"
+    },
+    {
+      "title": "吉林推出十项便利措施保障大冬会出入境",
+      "summary": "中新网长春12月24日电 (记者 张瑶)吉林省公安厅出入境管理总队24日介绍，正式推出贯穿落地、停留、离境全链条的十项便利化措施，为长春2027第33届世界…",
       "source": "中新网体育",
-      "url": "https://www.chinanews.com.cn/ty/2026/12-23/10753521.shtml",
-      "publishedAt": "2026-12-23T08:02:19.000Z",
-      "fetchedAt": "2026-12-24T05:35:50.449Z",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-24/10754336.shtml",
+      "publishedAt": "2026-12-24T13:18:34.000Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
+      "topic": "社会"
+    },
+    {
+      "title": "2026-2027中国手球超级联赛在佛山开赛",
+      "summary": "中新网佛山12月25日电 (记者 张璐)2026-2027中国手球超级联赛男子联赛佛山赛区(简称“赛事”)24日在顺德德胜体育中心体育馆正式开赛。这是该项国…",
+      "source": "中新网体育",
+      "url": "https://www.chinanews.com.cn/ty/2026/12-25/10754604.shtml",
+      "publishedAt": "2026-12-25T02:45:44.000Z",
+      "fetchedAt": "2026-12-25T05:23:03.868Z",
       "topic": "文化"
     }
   ]
